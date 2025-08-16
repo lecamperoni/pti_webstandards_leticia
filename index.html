@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradutor de Inglês - Let’s Translate</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #2E073F;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        header a {
+            background: white;
+            color: #2E073F;
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 2rem 1rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .card {
+            flex: 1 1 300px;
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2E073F;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            max-width: 500px;
+            margin: auto;
+        }
+        input, textarea, button {
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        button {
+            background: #2E073F;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        button:hover {
+            background: #2E073F;
+        }
+        footer {
+            text-align: center;
+            background: #f1f1f1;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+        /* Responsividade */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            .flex { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Let’s Translate</h1>
+        <p>Tradução profissional de inglês para português e vice-versa</p>
+        <a href="#contato">Solicitar Orçamento</a>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre o Tradutor</h2>
+        <p>Sou tradutor profissional com mais de 5 anos de experiência, especializado em traduções acadêmicas, técnicas e comerciais. Meu objetivo é entregar traduções precisas e no prazo, preservando o significado e o tom original do texto.</p>
+    </section>
+
+    <section id="servicos">
+        <h2>Serviços</h2>
+        <div class="flex">
+            <div class="card">
+                <h3>Documentos Oficiais</h3>
+                <p>Tradução de certidões, contratos, cartas e outros documentos formais.</p>
+            </div>
+            <div class="card">
+                <h3>Textos Acadêmicos</h3>
+                <p>Artigos, monografias, teses e resumos para publicações internacionais.</p>
+            </div>
+            <div class="card">
+                <h3>Legendagem</h3>
+                <p>Criação e tradução de legendas para vídeos, palestras e apresentações.</p>
+            </div>
+            <div class="card">
+                <h3>Revisão</h3>
+                <p>Correção e aperfeiçoamento de traduções já realizadas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vantagens">
+        <h2>Vantagens</h2>
+        <ul>
+            <li>Prazo rápido e compromisso com a qualidade</li>
+            <li>Preços acessíveis e transparentes</li>
+            <li>Confidencialidade garantida</li>
+            <li>Experiência em diversas áreas de tradução</li>
+        </ul>
+    </section>
+
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <form>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Let’s Translate - Todos os direitos reservados</p>
+        <p>Siga-nos: Instagram | LinkedIn</p>
+    </footer>
+
+</body>
+</html>
+
